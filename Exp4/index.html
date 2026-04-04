@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beautiful Places of India</title>
+
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+
+    <!--  NAVBAR -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">India Travel</a>
+
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+
+    </nav>
+
+    <!-- HEADER -->
+
+    <header>
+        <h1>Beautiful Places of India</h1>
+        <p>Explore Scenic Destinations</p>
+    </header>
+
+    <!-- FILTER BUTTONS -->
+
+    <div class="buttons">
+        <button class="active" onclick="filterImages('all')">All</button>
+        <button onclick="filterImages('hill')">Hill Stations</button>
+        <button onclick="filterImages('beach')">Beaches</button>
+        <button onclick="filterImages('heritage')">Heritage</button>
+    </div>
+
+    <!-- GALLERY -->
+
+    <div class="gallery">
+
+
+        <img src="https://www.tusktravel.com/blog/wp-content/uploads/2024/05/Nainital.jpg" class="hill"
+            data-title="Nainital Lake" data-desc="A peaceful lake surrounded by mountains in Uttarakhand."
+            data-category="Hill Station" onclick="openModal(this)">
+
+        <img src="https://c.ndtvimg.com/2025-05/tvo5sgd_manali_625x300_01_May_25.jpg" class="hill" data-title="Manali"
+            data-desc="Snowy mountains and adventure activities in Himachal Pradesh." data-category="Hill Station"
+            onclick="openModal(this)">
+
+        <img src="https://thedreamridersgroup.com/pages/og/2025-07-23-6880997e885b6.webp" class="hill"
+            data-title="Ladakh" data-desc="Cold desert with stunning mountain landscapes." data-category="Adventure"
+            onclick="openModal(this)">
+
+        <img src="https://s7ap1.scene7.com/is/image/incredibleindia/vagator-beach-goa-3-musthead-hero" class="beach"
+            data-title="Goa Beaches" data-desc="Famous for beaches, nightlife, and sunsets." data-category="Beach"
+            onclick="openModal(this)">
+
+        <img src="https://www.touracle.in/wp-content/uploads/2025/01/kerala.webp" class="beach"
+            data-title="Kerala Backwaters" data-desc="Beautiful houseboats and calm water scenery."
+            data-category="Nature" onclick="openModal(this)">
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD6ELdFmYmA76ctmi6Ri_BJYDRg9C0LoDQFw&s"
+            class="heritage" data-title="Jaipur" data-desc="The Pink City known for forts and palaces."
+            data-category="Heritage" onclick="openModal(this)">
+
+
+    </div>
+
+    <!-- MODAL -->
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+
+
+            <button class="close-btn" onclick="closeModal()">✕</button>
+
+            <div class="modal-body">
+                <div class="modal-img-wrap">
+                    <img id="modalImg" src="">
+                </div>
+
+                <div class="modal-info">
+                    <span id="modalCategory" class="category-badge"></span>
+                    <h2 id="modalTitle"></h2>
+                    <p id="modalDesc"></p>
+
+                    <div class="modal-meta">
+                        <p><strong>Country:</strong> India</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer>
+        <p>Travel Gallery | Incredible India</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Your JS -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
