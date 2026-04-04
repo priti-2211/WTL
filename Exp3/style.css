@@ -1,0 +1,50 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+/* Hero */
+.hero {
+  min-height: 100vh;
+  background: #2c3e50;
+  color: #fff;
+  padding-top: 70px;
+}
+.hero h1 {
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+.hero p {
+  color: #ccc;
+  margin-bottom: 24px;
+}
+
+/* Feature Cards */
+.feature-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 30px 20px;
+  cursor: pointer;
+  transition:
+    box-shadow 0.2s,
+    transform 0.2s;
+}
+.feature-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  transform: translateY(-4px);
+}
+.feature-card h4 {
+  color: #2c3e50;
+  margin-bottom: 8px;
+}
+.feature-card p {
+  color: #666;
+}
